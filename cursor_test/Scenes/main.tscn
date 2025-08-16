@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://c40c806pwfi0t"]
+
+[ext_resource type="PackedScene" uid="uid://6hqhx81e1fbc" path="res://Scenes/tile_map_layer.tscn" id="1_jjgbg"]
+
+[node name="Main" type="Node2D"]
+
+[node name="TileMapLayer" parent="." instance=ExtResource("1_jjgbg")]
